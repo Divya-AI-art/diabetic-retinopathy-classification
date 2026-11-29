@@ -22,7 +22,7 @@ class_names = [
 ]
 
 # Model path
-model_path = "/content/drive/MyDrive/Diabetic_Retinopathy_Project/best_dr_model.keras"
+model_path = "best_dr_model.keras"
 
 # Load trained model
 @st.cache_resource
